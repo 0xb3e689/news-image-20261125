@@ -12,11 +12,7 @@ A 1024×1024 editorial world-news front page summing up **Wednesday 25 November 
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-To regenerate `entry.png` from source locally (requires headless Chrome):
-
-```sh
-node src/render.mjs
-```
+`main.ts` verifies every PNG chunk's CRC-32 checksum, IHDR dimensions (≤1024×1024), byte cap (≤1 MiB), IDAT/IEND integrity, and post-write SHA-256 digest before writing `/output/entry.png`.
 
 ---
 
