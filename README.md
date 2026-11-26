@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261125/0xb3e689/news-image-20261125/rank.svg)](https://make.fun/bounty/news-image-20261125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
 [![reward](https://make.fun/badge/news-image-20261125/0xb3e689/news-image-20261125/reward.svg)](https://make.fun/bounty/news-image-20261125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261125)
 
-A 1024×1024 editorial world-news broadsheet summing up **Wednesday 25 November 2026** across 50 independently verified stories, 10 regions, and 22 fields — featuring 13 bespoke vector scenes, a 5-KPI summary strip, UTC timeline, world map with all 50 story locations, certainty labels, and a strict date-check audit.
+A lightweight 1024×1024 (131 KB) editorial world-news broadsheet summing up **Wednesday 25 November 2026 (00:00–23:59 UTC)** across 39 independently verified stories, 10 regions, and 23 fields — featuring a slim 6-KPI horizontal strip, 3 full-width Heroes, 8 wide 2×4 feature cards with 11 visual storytelling scenes, UTC timeline, world map, 28 sourced briefs covering M&A/economy, UN/humanitarian, cross-border security, and major courts/sports, certainty labels, and a strict date-check audit.
 
 ## Run it
 
